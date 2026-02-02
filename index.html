@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RG | Video editor Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="script.js"></script>
+</head>
+<body class="bg-background text-primary-text font-sans antialiased">
+
+    <header class="fixed top-0 left-0 w-full z-20 bg-background/90 backdrop-blur-sm border-b border-border-dark">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-widest uppercase">
+                <span class="text-white">RG</span><span class="text-secondary-text">.editor</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="text-white hover:text-secondary-text transition duration-300">About</a>
+                <a href="#services" class="text-white hover:text-secondary-text transition duration-300">Services</a>
+                <a href="#content" class="text-white hover:text-secondary-text transition duration-300">Projects</a>
+                <a href="#contact" class="text-white hover:text-secondary-text transition duration-300">Contact</a>
+            </nav>
+            
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-card-bg border-b border-border-dark md:hidden">
+            <nav class="flex flex-col px-6 py-4 space-y-4 text-sm font-medium">
+                <a href="#about" class="text-white hover:text-secondary-text transition duration-300">About</a>
+                <a href="#services" class="text-white hover:text-secondary-text transition duration-300">Services</a>
+                <a href="#content" class="text-white hover:text-secondary-text transition duration-300">Projects</a>
+                <a href="#contact" class="text-white hover:text-secondary-text transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        
+        <section id="hero" class="relative max-w-7xl mx-auto px-6 py-40 flex flex-col items-center justify-center text-center border-b border-border-dark mb-20">
+            <h1 class="text-6xl md:text-8xl font-extrabold tracking-tight mb-4 text-white">Rohit Gujjar</h1>
+            <p class="text-xl md:text-2xl text-secondary-text mb-8">Video Editor & Digital Content Creator</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#content" class="px-8 py-3 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition duration-300 shadow-lg">View My Work</a>
+                <a href="#contact" class="px-8 py-3 bg-transparent text-white border border-gray-700 font-semibold rounded-full hover:bg-gray-900 transition duration-300">Get In Touch</a>
+            </div>
+            <a href="#about" class="absolute bottom-10 animate-bounce">
+                <svg class="w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </a>
+        </section>
+
+        <section id="about" class="max-w-7xl mx-auto px-6 py-10 mb-20">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">About Me</h2>
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2 space-y-6 p-6 bg-card-bg rounded-xl border border-border-dark">
+                    <p class="text-secondary-text leading-relaxed">
+                        I am a versatile Video Editor passionate about transforming raw footage into engaging narratives. With 2+ years of experience in the freelance market, I specialize in advanced editing and color grading within DaVinci Resolve.
+                    </p>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center text-white"><span class="text-gray-500 mr-2">&#9679;</span>Expert in Motion Graphics and visual effects workflows.</li>
+                        <li class="flex items-center text-white"><span class="text-gray-500 mr-2">&#9679;</span>Delivers polished content ranging from vlogs to commercial projects.</li>
+                        <li class="flex items-center text-white"><span class="text-gray-500 mr-2">&#9679;</span>Maximize engagement with optimized vertical and horizontal edits.</li>
+                    </ul>
+                    <a href="#" class="inline-block text-sm text-white hover:text-secondary-text transition duration-300 mt-4 border-b border-gray-700 pb-1">Let's Connect &rarr;</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="assets/my pic.png" alt="RG editior" class="w-full h-auto rounded-xl object-cover shadow-2xl ">
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="max-w-7xl mx-auto px-6 py-10 mb-20 border-t border-border-dark pt-16">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-card-bg rounded-xl border border-border-dark hover:shadow-lg hover:shadow-gray-900 transition duration-300">
+                    <div class="text-3xl mb-4">📹</div>
+                    <h3 class="text-xl font-semibold mb-2 text-white">Video Editing</h3>
+                    <p class="text-secondary-text text-sm">Crafting cinematic narratives and polished commercial projects using DaVinci Resolve.</p>
+                </div>
+                <div class="p-6 bg-card-bg rounded-xl border border-border-dark hover:shadow-lg hover:shadow-gray-900 transition duration-300">
+                    <div class="text-3xl mb-4">🎨</div>
+                    <h3 class="text-xl font-semibold mb-2 text-white">Motion Graphics</h3>
+                    <p class="text-secondary-text text-sm">Enhancing videos with dynamic titles, visual effects, and custom overlays using Photoshop and vector software.</p>
+                </div>
+                <div class="p-6 bg-card-bg rounded-xl border border-border-dark hover:shadow-lg hover:shadow-gray-900 transition duration-300">
+                    <div class="text-3xl mb-4">🚀</div>
+                    <h3 class="text-xl font-semibold mb-2 text-white">Social Optimization</h3>
+                    <p class="text-secondary-text text-sm">Producing high-engagement content tailored for every platform, including Shorts and Reels.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="content" class="max-w-7xl mx-auto px-6 py-10 mb-20 border-t border-border-dark pt-16 overflow-hidden">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">Short-Form Content</h2>
+            
+            <div id="short-form-track" class="grid grid-cols-2 gap-4 md:flex md:gap-6 md:overflow-x-auto hide-scrollbar md:cursor-grab md:active:cursor-grabbing">
+                
+                <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black w-full md:flex-none md:w-[280px]" 
+                     data-src="https://www.youtube.com/embed/T6kWLlZv37M?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <iframe src="https://www.youtube.com/embed/T6kWLlZv37M?autoplay=1&mute=1&loop=1&playlist=T6kWLlZv37M&controls=0&showinfo=0&rel=0" 
+                            class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                    <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                        <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                    </div>
+                </div>
+
+                <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black w-full md:flex-none md:w-[280px]" 
+                     data-src="https://www.youtube.com/embed/XSWSmMBCrwg?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <iframe src="https://www.youtube.com/embed/XSWSmMBCrwg?autoplay=1&mute=1&loop=1&playlist=XSWSmMBCrwg&controls=0&showinfo=0&rel=0" 
+                            class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                    <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                        <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                    </div>
+                </div>  
+
+                <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black w-full md:flex-none md:w-[280px]" 
+                     data-src="https://www.youtube.com/embed/075kAE-g9as?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <iframe src="https://www.youtube.com/embed/075kAE-g9as?autoplay=1&mute=1&loop=1&playlist=075kAE-g9as&controls=0&showinfo=0&rel=0" 
+                            class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                    <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                        <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                    </div>
+                </div>  
+
+                <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black w-full md:flex-none md:w-[280px]" 
+                     data-src="https://www.youtube.com/embed/zeOzH7wYzdI?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <iframe src="https://www.youtube.com/embed/zeOzH7wYzdI?autoplay=1&mute=1&loop=1&playlist=zeOzH7wYzdI&controls=0&showinfo=0&rel=0" 
+                            class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                    <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                        <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                    </div>
+                </div> 
+
+                <div class="hidden md:contents"> 
+                    <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black flex-none w-[280px]" 
+                         data-src="https://www.youtube.com/embed/T6kWLlZv37M?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                        <iframe src="https://www.youtube.com/embed/T6kWLlZv37M?autoplay=1&mute=1&loop=1&playlist=T6kWLlZv37M&controls=0&showinfo=0&rel=0" 
+                                class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                        <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black flex-none w-[280px]" 
+                         data-src="https://www.youtube.com/embed/XSWSmMBCrwg?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                        <iframe src="https://www.youtube.com/embed/XSWSmMBCrwg?autoplay=1&mute=1&loop=1&playlist=XSWSmMBCrwg&controls=0&showinfo=0&rel=0" 
+                                class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                        <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black flex-none w-[280px]" 
+                         data-src="https://www.youtube.com/embed/075kAE-g9as?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                        <iframe src="https://www.youtube.com/embed/075kAE-g9as?autoplay=1&mute=1&loop=1&playlist=075kAE-g9as&controls=0&showinfo=0&rel=0" 
+                                class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                        <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden aspect-[9/16] cursor-pointer video-container bg-black flex-none w-[280px]" 
+                         data-src="https://www.youtube.com/embed/zeOzH7wYzdI?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                        <iframe src="https://www.youtube.com/embed/zeOzH7wYzdI?autoplay=1&mute=1&loop=1&playlist=zeOzH7wYzdI&controls=0&showinfo=0&rel=0" 
+                                class="w-full h-full object-cover pointer-events-none" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+                        <div class="absolute inset-0 flex items-center justify-center play-icon pointer-events-none bg-black/10 group-hover:bg-black/40 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-12 md:hidden">
+                <button id="view-more-shorts" class="px-8 py-3 bg-transparent text-white border border-gray-700 font-semibold rounded-full hover:bg-gray-800 transition duration-300 text-sm tracking-wide">View More Shorts</button>
+            </div>
+        </section>
+
+        <section id="projects" class="max-w-7xl mx-auto px-6 py-10 mb-20 border-t border-border-dark pt-16">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">Featured Projects</h2>
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="group bg-card-bg rounded-xl overflow-hidden border border-border-dark cursor-pointer video-container bg-black" 
+                     data-src="https://www.youtube.com/embed/AWmJ3CU327U?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <div class="aspect-video overflow-hidden relative">
+                        <img src="https://img.youtube.com/vi/AWmJ3CU327U/maxresdefault.jpg" alt="Long Video 1" class="w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center play-icon opacity-0 group-hover:opacity-100 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-semibold text-white mb-1">Cinematic Showcase 1</h3></div>
+                </div>
+
+                <div class="group bg-card-bg rounded-xl overflow-hidden border border-border-dark cursor-pointer video-container bg-black" 
+                     data-src="https://www.youtube.com/embed/8yNxJkKsPsc?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <div class="aspect-video overflow-hidden relative">
+                        <img src="https://img.youtube.com/vi/8yNxJkKsPsc/maxresdefault.jpg" alt="Long Video 2" class="w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center play-icon opacity-0 group-hover:opacity-100 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-semibold text-white mb-1">Cinematic Showcase 2</h3></div>
+                </div>
+
+                <div class="group bg-card-bg rounded-xl overflow-hidden border border-border-dark cursor-pointer video-container bg-black" 
+                     data-src="https://www.youtube.com/embed/c_N_4K02bZE?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <div class="aspect-video overflow-hidden relative">
+                        <img src="https://img.youtube.com/vi/c_N_4K02bZE/maxresdefault.jpg" alt="Long Video 3" class="w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center play-icon opacity-0 group-hover:opacity-100 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-semibold text-white mb-1">Cinematic Showcase 3</h3></div>
+                </div>
+
+                <div class="group bg-card-bg rounded-xl overflow-hidden border border-border-dark cursor-pointer video-container bg-black extra-project hidden" 
+                     data-src="https://www.youtube.com/embed/mldzYEn6R8k?autoplay=1&rel=0&modestbranding=1&playsinline=1">
+                    <div class="aspect-video overflow-hidden relative">
+                        <img src="https://img.youtube.com/vi/mldzYEn6R8k/maxresdefault.jpg" alt="Long Video 4" class="w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-80">
+                        <div class="absolute inset-0 flex items-center justify-center play-icon opacity-0 group-hover:opacity-100 transition-all duration-300">
+                            <div class="bg-black/50 rounded-full p-4 backdrop-blur-sm border border-white/20"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg></div>
+                        </div>
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-semibold text-white mb-1">Cinematic Showcase 4</h3></div>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-12">
+                <button id="view-more-projects" class="px-8 py-3 bg-transparent text-white border border-gray-700 font-semibold rounded-full hover:bg-gray-800 transition duration-300 text-sm tracking-wide">View More Projects</button>
+            </div>
+        </section>
+
+        <section id="contact" class="max-w-7xl mx-auto px-6 py-10 mb-20 border-t border-border-dark pt-16">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">Get In Touch</h2>
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-2/3 flex flex-col justify-center">
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Let's Create Something Amazing</h3>
+                    <p class="text-secondary-text mb-8 text-lg leading-relaxed">Ready to take your content to the next level? I'm currently accepting new projects. Click the button below to fill out my inquiry form, and I'll get back to you as soon as possible.</p>
+                    <div>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSccRx0SsHw6oWGvYMqONv90-QjrsTf141UyEfVH5Umi3ks9Fg/viewform?embedded=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 bg-white text-black font-bold text-lg rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-105 shadow-lg group">
+                            <span>Open Contact Form</span>
+                            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/3 space-y-6">
+                    <h3 class="text-2xl font-semibold mb-6 text-white">Contact Info</h3>
+                    <div class="space-y-4 p-6 bg-card-bg rounded-xl border border-border-dark">
+                        <p class="text-secondary-text">Email:</p><p class="text-white font-medium">editior@example.com</p><div class="h-px bg-gray-800"></div>
+                        <p class="text-secondary-text">Phone:</p><p class="text-white font-medium">+91 9898989898</p><div class="h-px bg-gray-800"></div>
+                        <p class="text-secondary-text">Location:</p><p class="text-white font-medium">kurukshetra, haryana (india)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-border-dark mt-20">
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center text-secondary-text text-sm">
+            <p>&copy; 2025 RG editor . All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition duration-300">Twitter</a>
+                <a href="#" class="hover:text-white transition duration-300">LinkedIn</a>
+                <a href="#" class="hover:text-white transition duration-300">GitHub</a>
+                <a href="#" class="hover:text-white transition duration-300">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="video-lightbox" class="fixed inset-0 z-50 hidden bg-black/95 flex items-center justify-center p-4 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+        <div class="relative w-full max-w-6xl h-full max-h-[90vh] flex items-center justify-center">
+            <button id="close-lightbox" class="absolute top-0 right-0 z-50 text-white hover:text-red-500 transition duration-300 p-4 transform translate-x-0 -translate-y-full md:translate-x-full md:translate-y-0">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            
+            <video id="lightbox-video" class="hidden w-full h-full object-contain rounded-lg shadow-2xl bg-black" controls controlsList="nodownload">
+                <source src="" type="video/mp4">
+            </video>
+
+            <iframe id="lightbox-iframe" 
+                    class="hidden w-full h-full aspect-video rounded-lg shadow-2xl bg-black" 
+                    src="" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    
+</body>
+</html>
